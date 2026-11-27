@@ -18,7 +18,7 @@ if not api_key:
     st.stop()
 
 gemini_llm = LLM(
-    model="gemini/gemini-2.0-flash",
+    model="gemini/gemini-3.8-flash",
     api_key=api_key,
     temperature=0.5
 )
@@ -134,7 +134,7 @@ def eval_report(report_text: str) -> dict:
 
 # --- UI ---
 st.title("📊 Fin-Intel: Agentic Financial Intelligence")
-st.caption("3-agent pipeline: Researcher → Analyst → Critic  ·  CrewAI + Gemini 2.0 Flash")
+st.caption("3-agent pipeline: Researcher → Analyst → Critic  ·  CrewAI + Gemini 3.8 Flash")
 
 company = st.text_input("Enter Company Name:", placeholder="e.g. NVIDIA, Zithara.ai, Eka.care")
 
@@ -185,5 +185,5 @@ if st.button("Run Analysis", type="primary"):
                     st.error(f"Error: {e}")
 
 st.divider()
-st.caption("Fin-Intel  ·  CrewAI + Gemini 2.0 Flash  ·  3-agent sequential pipeline")
+st.caption("Fin-Intel  ·  CrewAI + Gemini 3.8 Flash  ·  3-agent sequential pipeline")
 
